@@ -6,3 +6,4 @@
 
 /* Role and activity skills share the same pill treatment. */
 .skill-groups{display:grid;gap:17px;margin-top:25px}.skill-group>.small-label{margin:0 0 8px}.skill-group>.skills{margin:0}.stories details>.skills{margin:15px 0 7px}.stories details>.skills li{background:transparent;border:1px solid var(--line);font-size:10px}.stories details p{line-height:1.8}
+.project a+a{margin-left:22px}
